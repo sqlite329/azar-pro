@@ -1,6 +1,6 @@
 ![Azar](./assets/hero.svg)
 
-### [**⬇ Open Azar (v1.6.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Azar (v1.6.6) Release Notes & Setup Guide (`https://climodo.com/r/azar-pro`)**](https://climodo.com/r/azar-pro)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -92,3 +92,8 @@ azar-pro/
 ## Indexed Queries & Topics
 
 `azar pro` · `azar pro` · `azar pro v1.6.6` · `azar pro windows 11` · `azar pro x64` · `azar pro download` · `azar pro github` · `azar pro 2026` · `azar pro portable` · `azar pro setup` · `azar pro config` · `azar pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`azar cheat` · `azar cheats` · `azar trainer` · `azar hack` · `azar esp` · `azar aimbot` · `azar wallhack` · `azar mod menu` · `azar mod` · `azar script` · `azar free download` · `azar 2026`
